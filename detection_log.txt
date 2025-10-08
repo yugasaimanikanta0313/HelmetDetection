@@ -1,0 +1,50 @@
+================================================================================
+🚀 HELMET VIOLATION & LICENSE PLATE DETECTION SYSTEM
+================================================================================
+✅ Detects ALL persons without helmets
+✅ Reads license plate numbers using EasyOCR
+✅ Real-time violation tracking
+================================================================================
+
+ℹ️  Note: First run may be slower as EasyOCR downloads models
+Press Ctrl+C to stop
+
+🔧 Using device: cpu
+📦 Loading YOLO model...
+📦 Loading EasyOCR for license plate reading...
+    (First time may take a moment to download models)
+✅ Models loaded successfully!
+📹 Video: 576x720 @ 30fps, 132 frames
+💾 Output will be saved to: newmain_output.mp4
+
+🎬 Processing video frames...
+
+🚨 Frame 30: Violation detected (score=0.17)
+🚨 Frame 30: Violation detected (score=0.31)
+📊 Progress: 30/132 frames | Violations: 60 | Plates: 0
+🚨 Frame 60: Violation detected (score=0.17)
+🚨 Frame 60: Violation detected (score=0.39)
+📊 Progress: 60/132 frames | Violations: 120 | Plates: 0
+🚨 Frame 90: Violation detected (score=0.15)
+🚨 Frame 90: Violation detected (score=0.35)
+📊 Progress: 90/132 frames | Violations: 180 | Plates: 0
+🚨 Frame 120: Violation detected (score=0.15)
+🚨 Frame 120: Violation detected (score=0.26)
+🚨 Frame 120: Violation detected (score=0.15)
+🚨 Frame 120: Violation detected (score=0.23)
+📊 Progress: 120/132 frames | Violations: 243 | Plates: 0
+
+================================================================================
+✅ VIDEO PROCESSING COMPLETED!
+================================================================================
+📹 Total frames processed: 131
+👥 Total persons detected: 276
+⚠️  Helmet violations: 276 (100.0%)
+🚗 Vehicles processed: 173
+📋 Unique license plates: 0
+
+⚠️  No license plates detected
+💡 Note: License plate detection requires good quality images and proper lighting
+
+💾 Output saved to: newmain_output.mp4
+================================================================================
